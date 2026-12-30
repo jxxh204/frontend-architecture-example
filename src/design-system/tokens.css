@@ -1,0 +1,70 @@
+:root {
+  --color-text: #1f2328;
+  --color-text-sub: #59636e;
+  --color-surface: #ffffff;
+  --color-background: #f6f8fa;
+  --color-border: #d1d9e0;
+  --color-primary: #0a5fd1;
+  --color-danger: #c4232b;
+  --color-success: #1a7f37;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --radius: 10px;
+}
+
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font-family: system-ui, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+}
+
+.ds-button {
+  padding: var(--space-2) var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.ds-button[data-variant="primary"] {
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+  color: #ffffff;
+}
+
+.ds-card {
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+
+.ds-badge {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-sub);
+}
+
+.ds-badge[data-tone="danger"] {
+  color: var(--color-danger);
+}
+
+.ds-badge[data-tone="success"] {
+  color: var(--color-success);
+}
+
+.ds-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.ds-stack[data-direction="row"] {
+  flex-flow: row wrap;
+  align-items: center;
+}
