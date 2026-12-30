@@ -1,0 +1,6 @@
+[
+  { "loan_no": 101, "book_nm": "아침에 읽는 식물 이야기", "member_nm": "이하늘", "due_ymd": "20270103", "return_yn": "N" },
+  { "loan_no": 102, "book_nm": "작은 배의 항해 일지", "member_nm": "박바다", "due_ymd": "20270108", "return_yn": "N" },
+  { "loan_no": 103, "book_nm": "골목 빵집의 일 년", "member_nm": "최보리", "due_ymd": "20261228", "return_yn": "Y" },
+  { "loan_no": 104, "book_nm": "처음 만드는 나무 의자", "member_nm": "정가람", "due_ymd": "20270105", "return_yn": "N" }
+]
