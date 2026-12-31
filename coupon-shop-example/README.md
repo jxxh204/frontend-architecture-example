@@ -12,6 +12,12 @@ npm run build
 
 Node.js 22.22 이상이 필요해요. 데이터는 브라우저의 localStorage에 저장돼요.
 
+## 전체 설계도
+
+![화면, 계산, 가짜 서버가 서로 무엇을 가져다 쓰는지 그린 전체 설계도](./architecture.png)
+
+[architecture.excalidraw](./architecture.excalidraw)를 받아서 [Excalidraw](https://excalidraw.com)에서 열면 고칠 수 있어요. 고친 뒤에는 `architecture.png`로 다시 내보내 주세요.
+
 ## 파일
 
 | 파일 | 하는 일 |
