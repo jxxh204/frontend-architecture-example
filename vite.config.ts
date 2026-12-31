@@ -10,5 +10,7 @@ export default defineConfig({
   test: {
     environment: "jsdom",
     setupFiles: "./tests/setup.ts",
+    // coupon-shop-example은 따로 설치하고 테스트하는 프로젝트라 여기서는 빼요.
+    include: ["{src,tests}/**/*.test.{ts,tsx}"],
   },
 });
